@@ -1,0 +1,2 @@
+# Source code, .env, bin scripts, tests and private storage are never served. Only backend/public is re-opened.
+Require all denied

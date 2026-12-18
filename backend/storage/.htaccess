@@ -1,0 +1,2 @@
+# Defence in depth: storage/ must live outside the web root, but if it is ever exposed, deny everything.
+Require all denied

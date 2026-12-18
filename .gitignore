@@ -1,0 +1,20 @@
+# Secrets and local configuration
+.env
+backend/.env
+*.local
+
+# Build output and dependencies
+dist/
+node_modules/
+
+# Private runtime data (uploads and logs must never be committed)
+backend/storage/uploads/*
+backend/storage/logs/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/logs/.gitkeep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

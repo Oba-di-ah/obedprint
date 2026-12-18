@@ -1,0 +1,4 @@
+# XAMPP safety net: when the whole project folder sits under htdocs, nothing is web-accessible by default.
+# Only frontend/ and backend/public/ are re-opened by their own .htaccess files.
+Options -Indexes
+Require all denied

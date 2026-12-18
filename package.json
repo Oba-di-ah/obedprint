@@ -1,0 +1,16 @@
+{
+  "name": "obedprint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ObedPrint online printing and stationery ordering system",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test:frontend": "node tests/frontend/app.test.mjs",
+    "test:backend": "php backend/tests/unit.php && php backend/tests/integration.php"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.0"
+  }
+}
