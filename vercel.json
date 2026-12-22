@@ -5,7 +5,7 @@
   "buildCommand": "node scripts/build.mjs",
   "outputDirectory": "dist",
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR-PHP-BACKEND.example.com/api/:path*" }
+    { "source": "/api/:path*", "destination": "https://joy-corn-wrapping-warned.trycloudflare.com/obedprint/backend/public/api/:path*" }
   ],
   "headers": [
     {
